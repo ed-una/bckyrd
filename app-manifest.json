@@ -1,0 +1,27 @@
+{
+  "manifest_version": 1,
+  "type": [
+    "activity"
+  ],
+  "name": "BCKYRD",
+  "icon": "icon.png",
+  "binary": "BCKYRD_1.0.1.uapp",
+  "previews": "previews/",
+  "appVersion": "1.0.1",
+  "minKernelVersion": "1.4.0",
+  "requiredHardware": [
+    "GPS",
+    "HR"
+  ],
+  "description": "A backyard ultra race clock. It keeps the official bell, shows the time left and the pace you need, warns you before every bell, and records the whole race as a FIT file.",
+  "id": "91ADDA1D7BF2A0B3",
+  "supportsLaps": true,
+  "supportsDistance": true,
+  "supportsTrack": true,
+  "supportsHeartbeat": true,
+  "supportsElevation": true,
+  "supportsStep": false,
+  "supportsSpeed": "pace",
+  "customMeasures": [],
+  "stravaExport": true
+}

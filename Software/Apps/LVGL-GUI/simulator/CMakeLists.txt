@@ -71,7 +71,7 @@ target_compile_definitions(BCKYRDSimulator PRIVATE
     ${UNA_SDK_DEFINES_SIMULATOR}
     ${UNA_SDK_DEFINES_GUI_LVGL}
     "LV_MEM_SIZE=(36U*1024U)"  # as in BCKYRD-CMake/CMakeLists.txt
-    APP_ID="FB9E66CA40187BD9"   # as in BCKYRD-CMake/CMakeLists.txt
+    APP_ID="91ADDA1D7BF2A0B3"   # as in BCKYRD-CMake/CMakeLists.txt
     DEV_ID="UNA Simulator"
     BUILD_VERSION="1.0.0-sim"
 )

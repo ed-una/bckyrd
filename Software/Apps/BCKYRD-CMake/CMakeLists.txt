@@ -15,9 +15,9 @@ set(APP_USER_NAME "BCKYRD")
 set(APP_FILE_NAME "BCKYRD")
 set(APP_TYPE "Activity")
 set(DEV_ID "UNA")
-# A local ID (random). For a store release, use the ID apps.unawatch.com
-# issues, here and in LVGL-GUI/simulator/CMakeLists.txt.
-set(APP_ID "FB9E66CA40187BD9")
+# The App ID apps.unawatch.com issued for BCKYRD (from 1.0.1). It must never
+# change, and must match LVGL-GUI/simulator/CMakeLists.txt.
+set(APP_ID "91ADDA1D7BF2A0B3")
 set(RESOURCES_PATH "${CMAKE_CURRENT_SOURCE_DIR}/../../../Resources")
 set(OUTPUT_PATH "${CMAKE_CURRENT_SOURCE_DIR}/../../../Output")
 set(LIBS_PATH "${CMAKE_CURRENT_SOURCE_DIR}/../../Libs")

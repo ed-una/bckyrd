@@ -61,7 +61,7 @@ Design rules: all text white, or black on a filled pill; greys for shapes only; 
 | `Design\` | `screens.png` (the README's eight screens, from `gallery\make_screens_image.py`); `gallery\` (gallery script, contact sheet tools, the watch screenshots and sheet, the watch test's screenshots in `watch-race\` and `race-test-sheet.png`, the rc3 watch session's in `watch-rc3\` and `rc3-watch-sheet.png`); `icons\` (`make_icons.py`, which draws the launcher icon, and its preview). |
 | `Resources\` | The launcher icons (`icon_30x30.png`, `icon_60x60.png`): icon A, the lap clock, from `Design\icons\make_icons.py`. |
 
-App ID `FB9E66CA40187BD9` (local, random), set in `BCKYRD-CMake/CMakeLists.txt` and `LVGL-GUI/simulator/CMakeLists.txt`; they must agree. A store release will use the ID apps.unawatch.com issues.
+App ID `91ADDA1D7BF2A0B3`, issued by the UNA app store (apps.unawatch.com) and used from 1.0.1, set in `BCKYRD-CMake/CMakeLists.txt` and `LVGL-GUI/simulator/CMakeLists.txt`; they must agree, and it must never change again (the phone app matches new versions to the installed app by it). 1.0.0 used a local ID, `FB9E66CA40187BD9`. The store manifest is `app-manifest.json` at the repo root.
 
 ## Build and test
 
