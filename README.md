@@ -26,9 +26,13 @@ The one-page guide for race day is [RACE_DAY.md](RACE_DAY.md).
 
 ## Install
 
-You need a UNA Watch and a computer with a USB cable. Download `BCKYRD_1.0.0.uapp` from [Releases](https://github.com/ed-una/bckyrd/releases), then install it one of these two ways.
+Install from the UNA app store in the UNA phone app (search BCKYRD). It needs watch firmware 1.4.0 or newer.
 
-### Recommended: `una_watch install` (firmware 1.8.0-rc1 or newer)
+### Or from a computer
+
+You need a UNA Watch and a computer with a USB cable. Download `BCKYRD_1.0.1.uapp` from the [1.0.1 release](https://github.com/ed-una/bckyrd/releases/tag/v1.0.1), then install it one of these two ways.
+
+#### `una_watch install` (firmware 1.8.0-rc1 or newer)
 
 This needs watch firmware **1.8.0-rc1 or newer**. Developer mode, which the install needs, first came in watch firmware 1.8.0-rc1 (a pre-release, 7 December 2026, in [una-kernel-public's releases](https://github.com/UNAWatch/una-kernel-public/releases)). On firmware 1.7.0 or older there is no Developer item in Settings > Device: copy the app by hand instead (below).
 
@@ -36,17 +40,17 @@ This needs watch firmware **1.8.0-rc1 or newer**. Developer mode, which the inst
 2. Plug the watch into the computer and install BCKYRD with the UNA SDK's `una_watch` tool (it needs Python and `pip install pyserial`):
 
    ```
-   python una-sdk/Utilities/Scripts/una_watch/una_watch.py install BCKYRD_1.0.0.uapp
+   python una-sdk/Utilities/Scripts/una_watch/una_watch.py install BCKYRD_1.0.1.uapp
    ```
 
    The watch restarts. Open BCKYRD from the app list (the top right button).
 
 The tool puts the app where the watch expects it, checks the copy on the watch and restarts the watch for you. To update, install the new `.uapp` the same way.
 
-### Any firmware: copy by hand
+#### Any firmware: copy by hand
 
 1. Plug the watch into the computer. Its drive opens (named `UNA WATCH` on most watches).
-2. Copy `BCKYRD_1.0.0.uapp` into `Apps/BCKYRD/` on the watch's drive. Make the `BCKYRD` folder if it isn't there. When updating, delete the older `.uapp` in that folder after copying the new one: the folder must hold only one. Leave the other files in it alone (your settings and races).
+2. Copy `BCKYRD_1.0.1.uapp` into `Apps/BCKYRD/` on the watch's drive. Make the `BCKYRD` folder if it isn't there. When updating, delete the older `.uapp` in that folder after copying the new one: the folder must hold only one. Leave the other files in it alone (your settings and races).
 3. **On a Mac**, run `dot_clean -m "/Volumes/UNA WATCH"` in Terminal before ejecting. macOS leaves hidden `._` files on the drive, and they can stop the app loading.
 4. Eject the watch's drive, then unplug.
 5. Restart the watch: it finds new apps only when it starts. Open BCKYRD from the app list (the top right button).
