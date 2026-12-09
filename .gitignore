@@ -1,0 +1,9 @@
+# Build output (watch builds, test builds, host tests, simulator runs)
+/build/
+/build-*/
+/Tests/Host/build/
+sim-out/
+*.uapp
+
+# Local notes: the working plan and the next-session prompt, never pushed
+/notes/
